@@ -1,0 +1,24 @@
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+        http://www.springframework.org/schema/beans
+        http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- Dev bean -->
+<!--    <bean id="dev" class="com.hemanth.Dev">-->
+<!--&lt;!&ndash;        <property name="age" value="18" />&ndash;&gt;-->
+<!--&lt;!&ndash;        <constructor-arg  value="18 " />&ndash;&gt;-->
+<!--&lt;!&ndash;        <property name="laptop" ref="lab1"/>&ndash;&gt;-->
+<!--        <constructor-arg ref="lab1" />-->
+<!--    </bean>-->
+
+<!--    &lt;!&ndash; Laptop bean &ndash;&gt;-->
+<!--    <bean id="lab1" class="com.hemanth.Laptop"/>-->
+    <bean id="dev" class="com.hemanth.Dev" autowire="byType">
+<!--        <property name="comp" ref="lap1"/>-->
+    </bean>
+    <bean  id = "comp" class=" com.hemanth.Laptop"  primary="true"/>
+    <bean  id = "comp1" class=" com.hemanth.Desktop"/>
+
+
+</beans>
